@@ -1,0 +1,32 @@
+SUMMARY
+
+Account Type: Savings
+Customer Name: Young Min Kim
+Interest rate: 1.2%
+Monthly Interest: $2.10
+Balance: $2100.00
+
+Transactions:
+
+Type amount          balance         Descriptions             
+D    $1000.00        $2000.00        Initial Deposit          
+D    $100.00         $2100.00        ATM Deposit              
+
+---------------------------------
+
+SUMMARY
+
+Account Type: Checking
+Customer Name: Yoonhee Kim
+Interest rate: 1.2%
+Monthly Interest: $1.90
+Balance: $1900.00
+
+Transactions:
+
+Type amount          balance         Descriptions             
+D    $1000.00        $2000.00        Initial Deposit          
+W    $100.00         $1900.00        ATM Withdraw             
+
+---------------------------------
+
