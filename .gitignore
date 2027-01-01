@@ -27,3 +27,9 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+build/
+dist/
+nbproject/private/
+.idea/
+*.iml
+*.class
